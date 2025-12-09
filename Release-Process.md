@@ -6,5 +6,7 @@
 
 ## Release
 
-* Create tag: run `git tag -a x.y.z -m "Release pkl-k8s version x.y.z"
-* Push: `git push upstream refs/tags/x.y.z`
+* Create two tags:
+   - `git tag -a x.y.z -m "Release pkl-k8s version x.y.z"`
+   - `git tag -a k8s@x.y.z -m "Release pkl-k8s version x.y.z"`
+* Push both tags to upstream
